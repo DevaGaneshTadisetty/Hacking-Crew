@@ -1,0 +1,1 @@
+// Starter file for frontend/src/components/PolicyCard.jsx

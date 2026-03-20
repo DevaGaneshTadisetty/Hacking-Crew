@@ -1,0 +1,1 @@
+// Starter file for backend/src/main/java/com/giginsurance/entity/User.java
